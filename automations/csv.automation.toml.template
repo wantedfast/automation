@@ -1,0 +1,12 @@
+version = 1
+id = "csv"
+kind = "cron"
+name = "同花顺热点复盘图片转CSV"
+prompt = "切换到 {{REPO_ROOT}}，运行 node tools/fetch_hot_review_limit_up.mjs。只处理接口最新日期；已有 CSV 或非交易日均视为正常跳过。失败时报告错误与 parse_timing.json 路径，不得手工编造 CSV。"
+status = "ACTIVE"
+rrule = "FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=20;BYMINUTE=0"
+model = "gpt-5.5"
+reasoning_effort = "medium"
+execution_environment = "local"
+target = { type = "project", project_id = "{{REPO_ROOT}}" }
+cwds = ["{{REPO_ROOT}}"]

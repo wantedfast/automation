@@ -1,0 +1,52 @@
+{
+  "thresholds": {
+    "high_open_threshold": 1.0,
+    "strong_high_open_threshold": 5.0,
+    "flat_open_lower": -0.5,
+    "flat_open_upper": 0.5,
+    "low_open_threshold": -0.5,
+    "strong_low_open_threshold": -3.0,
+    "limit_open_threshold": 9.5
+  },
+  "candidate_limits": {
+    "top_open_change": 5
+  },
+  "stock_judge_board_filter": {
+    "enabled": true,
+    "include_boards": ["main_board"],
+    "exclude_boards": ["chinext", "star", "bse"],
+    "keep_confirmation_only": true
+  },
+  "stock_judge_pool": {
+    "top_n_by_open_change": 50,
+    "per_admitted_theme_top_n": 5,
+    "max_stock_judge_pool_size": 80
+  },
+  "capacity_core_keywords": [
+    "龙头",
+    "央企",
+    "国资",
+    "行业龙头",
+    "市占率",
+    "封装基板",
+    "设备龙头",
+    "核心材料",
+    "铜龙头",
+    "通信芯片",
+    "高速通信",
+    "先进封装",
+    "é¾™å¤´",
+    "å¤®ä¼",
+    "å›½èµ„",
+    "è¡Œä¸šé¾™å¤´",
+    "å¸‚å çŽ‡",
+    "å°è£…åŸºæ¿",
+    "è®¾å¤‡é¾™å¤´",
+    "æ ¸å¿ƒææ–™",
+    "é“œé¾™å¤´",
+    "é€šä¿¡èŠ¯ç‰‡",
+    "é«˜é€Ÿé€šä¿¡",
+    "å…ˆè¿›å°è£…"
+  ],
+  "manual_capacity_cores": []
+}

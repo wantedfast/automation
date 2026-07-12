@@ -1,0 +1,1 @@
+{"name":"a-share-codex-automations","version":"1.0.0","private":true,"engines":{"node":">=18"},"scripts":{"check":"powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check.ps1","fetch":"node tools/fetch_hot_review_limit_up.mjs","auction:dry":"node tools/run_auction_chain_925.mjs --dry-run-webhook"}}

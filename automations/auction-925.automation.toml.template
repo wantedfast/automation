@@ -1,0 +1,12 @@
+version = 1
+id = "a-9-25-v2-2"
+kind = "cron"
+name = "A股9:25集合竞价强度判断 V2"
+prompt = "切换到 {{REPO_ROOT}}。确认环境变量 A_STOCK_OPEN_AUCTION_WEBHOOK_URL 与 A_STOCK_OPEN_AUCTION_WEBHOOK_TOKEN 均存在，否则停止。运行 node tools/run_auction_chain_925.mjs。严格采用 Theme Gate -> Stock Judge，禁止编造竞价成交额、封单金额、量比、未匹配量或盘口深度。"
+status = "ACTIVE"
+rrule = "FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=9;BYMINUTE=15"
+model = "gpt-5.6-terra"
+reasoning_effort = "medium"
+execution_environment = "local"
+target = { type = "project", project_id = "{{REPO_ROOT}}" }
+cwds = ["{{REPO_ROOT}}"]

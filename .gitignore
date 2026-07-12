@@ -1,0 +1,11 @@
+.env
+inputs/limit_up/*.csv
+inputs/limit_up_images/*.png
+runs/**
+test/**
+*.log
+*.tmp-*
+__pycache__/
+node_modules/
+test-codex-home-*/
+!.gitkeep
